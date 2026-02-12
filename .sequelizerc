@@ -1,0 +1,10 @@
+const {resolve} = require('node:path'); // permite pegar o caminho exato do caminho para a pasta que queremos acessar
+
+module.exports = {
+    config: resolve(__dirname, 'src', 'config', 'database.cjs'), // __dirname pega o caminho exato da pasta atual
+    'migrations-path': resolve(__dirname, 'src', 'database', 'migrations'), //indo para a pasta migrations
+    'models-path': resolve(__dirname, 'src', 'app', 'models'), // indo para a pasta models
+
+};
+
+// este arquivo serve para configurar o sequelize e pegar o caminho exato da pasta que queremos acessar
