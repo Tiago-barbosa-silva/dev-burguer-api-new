@@ -2,8 +2,10 @@ import { Sequelize } from 'sequelize';
 import databaseConfig from '../config/database.cjs'; //importando o arquivo de configuração do banco de dados
 import User from '../app/models/User.js'; //importando o model User da pasta models para ser usado na classe Database
 import Product from '../app/models/Product.js';
+import Category from '../app/models/Category.js';
 
-const models = [User,Product]; //criando um array chamado models para armazenar as models que vão sendo criadas
+
+const models = [User,Product,Category]; //criando um array chamado models para armazenar as models que vão sendo criadas
 
 
 class Database { //criando uma classe chamada Database para configurar o banco de dados

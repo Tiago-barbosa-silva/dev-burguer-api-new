@@ -33,6 +33,8 @@ class ProductController {
 
     async index(_request, response) {
         const products = await Product.findAll();
+
+
         return response.status(200).json(products);
     }
 
