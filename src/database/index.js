@@ -15,7 +15,7 @@ class Database { //criando uma classe chamada Database para configurar o banco d
 
     init(){
     this.connection = new Sequelize(databaseConfig); //criando uma conexão com o banco de dados
-    models.map((model)=> model.init(this.connection)); //criando as models
+    models.map((model)=> model.init(this.connection)).map(model => model.associate && model.associate(this.connection.models) ); //criando as models
     }
 }
 

@@ -13,6 +13,8 @@ class User extends Model { //cria uma classe chamada User que herda da classe Mo
          tableName: 'users', //passa o nome da tabela
       },
     );
+
+    return this;
   }
  }
 
